@@ -1,4 +1,5 @@
-# Biji
-一款拟物化风格的个人笔记软件（Skeuomorphic Note-taking App）
+# Biji（笔记）
+一款拟物化风格的个人笔记软件
 
-<img width="300" alt="bc24a8fb7a7ff80751177817cafc1fbd" src="https://github.com/user-attachments/assets/6eadbfea-4487-4095-ae41-ae08e60d626f" />
+<img width="300" alt="498b3fbe7c21d029fddb654ba1ef3d70" src="https://github.com/user-attachments/assets/df6b75d1-f585-40ab-9341-e114e2120f23" />
+
